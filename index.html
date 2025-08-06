@@ -51,6 +51,10 @@
                                 <input type="radio" name="aspectRatio" value="4x5">
                                 <span>4:5 Post (2160×2700)</span>
                             </label>
+                            <label class="radio-option">
+                                <input type="radio" name="aspectRatio" value="3x4">
+                                <span>3:4 Portrait (2160×2880)</span>
+                            </label>
                         </div>
                     </div>
                     
@@ -60,6 +64,22 @@
                             <input type="checkbox" id="addText">
                             <span>Add "LR Presets Linked in Bio" text</span>
                         </label>
+                        <label class="checkbox-option">
+                            <input type="checkbox" id="addBorder" checked>
+                            <span>Add white border around video</span>
+                        </label>
+                    </div>
+                    
+                    <div class="control-group">
+                        <h3>Animation Speed</h3>
+                        <div class="speed-control">
+                            <input type="range" id="speedSlider" min="0.5" max="1.5" step="0.1" value="1" class="speed-slider">
+                            <div class="speed-labels">
+                                <span>Slower</span>
+                                <span id="speedValue">Normal</span>
+                                <span>Faster</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
